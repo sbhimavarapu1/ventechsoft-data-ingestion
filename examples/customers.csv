@@ -1,0 +1,4 @@
+customer_id,name,email,country
+1001,Ana Patel,ana.patel@example.com,US
+1002,Ben Lee,,US
+1003,Carla Gomez,carla.gomez@example.com,MX
