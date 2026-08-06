@@ -1,12 +1,12 @@
 # ventechsoft-data-ingestion
 
 Starter data-ingestion utilities for local batch pipelines. The first module reads
-CSV, JSON, or JSONL files, validates required fields, writes accepted records as
+CSV, JSON, JSONL, and NDJSON files, validates required fields, writes accepted records as
 JSONL, and optionally saves rejected records with validation errors.
 
 ## Features
 
-- CSV, JSON, and JSONL input support
+- CSV, JSON, JSONL, and NDJSON input support
 - Required-field validation
 - Separate accepted and rejected outputs
 - Command-line interface
