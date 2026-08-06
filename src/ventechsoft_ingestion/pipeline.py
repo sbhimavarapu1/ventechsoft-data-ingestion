@@ -1,4 +1,4 @@
-"""Local batch-ingestion pipeline for CSV, JSON, and JSONL files."""
+"""Local batch-ingestion pipeline for CSV, JSON, JSONL, and NDJSON files."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from typing import Any
 from .models import IngestionResult
 from .validators import validate_required_fields
 
-SUPPORTED_SUFFIXES = {".csv", ".json", ".jsonl"}
+SUPPORTED_SUFFIXES = {".csv", ".json", ".jsonl", ".ndjson"}
 
 
 def _read_csv(path: Path) -> Iterator[dict[str, Any]]:
